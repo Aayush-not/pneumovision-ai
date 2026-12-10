@@ -1,6 +1,11 @@
+
 numpy
 pandas
 Pillow
 scikit-learn
 matplotlib
 tqdm
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
