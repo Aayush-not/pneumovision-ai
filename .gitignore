@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Data and generated artifacts
+datasets/raw/
+datasets/processed/
+artifacts/
+*.pth
+*.pt
+
+# Frontend (future)
+node_modules/
+.next/
+out/
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
