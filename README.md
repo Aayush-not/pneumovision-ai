@@ -12,15 +12,15 @@ Built using ResNet18, PyTorch, FastAPI and Next.js, the project combines image c
 
 ### 1. Main Dashboard & Prediction Result
 
-![PneumoVision Dashboard](screenshots/dashboard.png)
+![PneumoVision Dashboard](screenshots/dashboard.png.png)
 
 ### 2. Explainable AI – Grad-CAM Visualization
 
-![Grad-CAM Visualization](screenshots/gradcam-visualization.png)
+![Grad-CAM Visualization](screenshots/gradcam-visualization.png.png)
 
 ### 3. Explainable AI Information
 
-![Explainable AI](screenshots/explainable-ai.png)
+![Explainable AI](screenshots/explainable-ai.png.png)
 
 ---
 
@@ -110,9 +110,9 @@ PneumoVision-AI/
 │   └── best_model.pth
 │
 ├── screenshots/
-│   ├── dashboard.png
-│   ├── gradcam-visualization.png
-│   └── explainable-ai.png
+│   ├── dashboard.png.png
+│   ├── gradcam-visualization.png.png
+│   └── explainable-ai.png.png
 │
 ├── requirements.txt
 ├── .gitignore
@@ -132,7 +132,7 @@ PneumoVision-AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Aayush-hot/pneumovision-ai.git
+git clone https://github.com/Aayush-not/pneumovision-ai.git
 cd pneumovision-ai
 ```
 
@@ -215,7 +215,7 @@ Biomedical Engineering | AI & Medical Technology
 
 **Project:** My First Independent Project
 
-**GitHub:** [Aayush-hot](https://github.com/Aayush-hot)
+**GitHub:** [Aayush-not](https://github.com/Aayush-not)
 
 ---
 
