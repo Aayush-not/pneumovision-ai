@@ -1,25 +1,26 @@
+
 # Python
-__pycache__/
-*.py[cod]
 .venv/
 venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
 .env
-.ipynb_checkpoints/
+.env.*
+!.env.example
 
-# Data and generated artifacts
-datasets/raw/
-datasets/processed/
-artifacts/
-*.pth
-*.pt
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
 
-# Frontend (future)
-node_modules/
-.next/
-out/
-.env.local
+# Local database
+backend/history.db
 
-# OS / editor
-.DS_Store
-Thumbs.db
+# Editor
 .vscode/
+
+# Large training datasets
+datasets/
